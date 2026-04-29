@@ -1,0 +1,19 @@
+{
+  "name": "Meta Ads Marketing Dashboard",
+  "slug": "meta-ads-marketing-dashboard",
+  "created_at": "2026-04-29T15:23:05.424Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://meta-ads-marketing-dashboard-web.onrender.com",
+    "backend_prod": "https://meta-ads-marketing-dashboard-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
